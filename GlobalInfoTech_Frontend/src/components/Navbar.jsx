@@ -17,7 +17,7 @@ const Navbar = () => {
         {/* Desktop Menu */}
         <ul className="hidden md:flex space-x-8 text-gray-700 font-medium">
           <li>
-            <a href="#" className="block hover:text-blue-600">
+            <a href="/" className="block hover:text-blue-600">
               Home
             </a>
           </li>

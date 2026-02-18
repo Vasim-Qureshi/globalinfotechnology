@@ -1,5 +1,6 @@
 // Hero.jsx
 import React from "react";
+import BusinessCategory from "./BusinessCategory";
 
 const Hero = () => {
   return (
@@ -10,6 +11,7 @@ const Hero = () => {
           "url('https://i.etsystatic.com/40725696/r/il/4882e7/4705247420/il_fullxfull.4705247420_6qbb.jpg')", backgroundBlendMode:"darken"  // Replace with your own bg image
       }}
     >
+      <BusinessCategory />
       {/* Overlay */}
       <div className=""></div>
 
@@ -25,7 +27,7 @@ const Hero = () => {
           "क्या आप भी अपनी व्यवसायिक वेबसाइट बनवाना चाहते हैं? तो आइए हमारे साथ"
         </p>
 
-        <div className="flex justify-center gap-4">
+        {/* <div className="flex justify-center gap-4">
           <a
             href="#get-started"
             className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg text-lg font-semibold shadow-lg transition"
@@ -38,7 +40,7 @@ const Hero = () => {
           >
             Learn More
           </a>
-        </div>
+        </div> */}
       </div>
     </section>
   );

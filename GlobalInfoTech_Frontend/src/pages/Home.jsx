@@ -15,9 +15,7 @@ import { handleAIQueryStreaming } from "../utils/handleAIQuery.js";
 const Home = () => {
   return (
     <div className="w-full min-h-screen bg-gray-50">
-      {/* Navbar */}
-      <Navbar />
-
+      
       {/* Hero Section */}
       <section id="hero">
         <Hero />
@@ -57,10 +55,6 @@ const Home = () => {
         apiEndpoint="/api/ai" // not used when handleAIQuery provided, but harmless
         handleAIQuery={(message) => handleAIQueryStreaming(message)}
       />
-      {/* Footer */}
-      <footer className="py-6 text-center text-gray-600 border-t">
-        © {new Date().getFullYear()} Global Info Technology. All rights reserved.
-      </footer>
     </div>
   );
 };
